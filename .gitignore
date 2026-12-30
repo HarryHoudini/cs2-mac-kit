@@ -1,0 +1,12 @@
+# local manifest made by tools/refresh-manifest.py from the owner's own game download
+game-manifest.local.tsv
+# build and private working files never leave this machine
+work/
+__pycache__/
+STATUS.md
+obj/
+bin/
+target/
+*.log
+._*
+.DS_Store
